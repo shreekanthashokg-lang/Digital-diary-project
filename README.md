@@ -77,3 +77,34 @@ GitHub: shreekanthashokg-lang (github.com in Bing)
 Email: 2222509208@svysa-sas.edu.in
 
 
+## 🚀 Getting Started
+
+### Prerequisites
+- Python 3.9 or higher
+- pip
+- Git
+
+### Installation
+
+1. Clone the repository.
+2. Navigate to the project directory.
+3. Install dependencies:
+
+   pip install -r requirements.txt
+
+4. Start the Flask application:
+
+   python app.py
+
+5. Open the local address displayed in your terminal.
+
+## ✨ Features
+
+- User registration and login
+- Create and manage diary entries
+- Mood tracking
+- Tag management
+- Search diary entries
+- Responsive user interface
+
+
