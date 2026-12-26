@@ -10,11 +10,6 @@ https://img.shields.io/badge/license-MIT-green
 
 
 
-
-
-
-
-
 🛠️ Tech Stack
 Layer	Technology
 Backend	Flask (Python)
@@ -45,17 +40,6 @@ digital-diary/
 │   └── style.css
 └── README.md
 Note: The templates and static folders are required for the app to run. If missing, create them based on the routes defined in app.py.
-
-
-
-
-
-
-
-
-
-
-
 
 
 
