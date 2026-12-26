@@ -16,6 +16,23 @@ from datetime import datetime
 import os
 import json
 
+import re
+
+def validate_password(password):
+    if len(password) < 8:
+        return "Password must contain at least 8 characters."
+
+    if not re.search(r"[A-Z]", password):
+        return "Password must contain an uppercase letter."
+
+    if not re.search(r"[a-z]", password):
+        return "Password must contain a lowercase letter."
+
+    if not re.search(r"\d", password):
+        return "Password must contain a number."
+
+    return None
+
 # Initialize Flask app
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'college-project-secret-key-2024'
